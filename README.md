@@ -57,5 +57,8 @@ Once user threads finish, a `load_test_chart.png` file appears in the project ro
 - **SLF4J binder warnings**: Already mitigated via Logback; if you add another binding, keep only one on the classpath.
 - **Network/API errors**: Non-2xx responses increment error counters and still appear in the chart, so inspect the console/logs for real HTTP status codes.
 
-## License
-This repository currently has no explicit license. Add one before sharing publicly.
+## Author
+
+Created by Rahul Sharma
+
+
